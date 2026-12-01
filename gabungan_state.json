@@ -1,37 +1,29 @@
 {
   "name": "GABUNGAN",
-  "equity": 2480.33,
+  "equity": 2507.64,
   "initial": 3000.0,
-  "pnl_usd": -519.67,
-  "pnl_pct": -17.32,
-  "cash_usd": 687.1,
+  "pnl_usd": -492.36,
+  "pnl_pct": -16.41,
+  "cash_usd": 1252.05,
   "holdings": {
-    "BTCUSDT": 0.00860531,
-    "HLAL": 19.433719
+    "HLAL": 18.609537
   },
   "positions": {
-    "BTC": {
-      "qty": 0.00860531,
-      "avg_cost": 78060.0305,
-      "since": "2026-11-01T06:48:57.057097+00:00",
-      "last_price": 60013.02
-    },
     "HLAL": {
-      "qty": 19.433719,
+      "qty": 18.609537,
       "avg_cost": 75.439,
       "since": "2026-09-28T18:00:17.505909+00:00",
-      "last_price": 65.7,
-      "price_date": "2026-11-25"
+      "last_price": 67.47,
+      "price_date": "2026-11-30"
     }
   },
   "allocation_pct": {
-    "BTC": 20.8,
-    "HLAL": 51.5,
-    "USDT": 27.7
+    "HLAL": 50.1,
+    "USDT": 49.9
   },
-  "n_trades": 21,
-  "bar_date": "2026-11-29",
-  "updated_at": "2026-11-30T08:58:20.381217+00:00",
+  "n_trades": 23,
+  "bar_date": "2026-11-30",
+  "updated_at": "2026-12-01T16:37:52.104175+00:00",
   "history": [
     {
       "date": "2026-09-27",
@@ -288,6 +280,10 @@
     {
       "date": "2026-11-29",
       "equity": 2480.33
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 2507.64
     }
   ]
 }
